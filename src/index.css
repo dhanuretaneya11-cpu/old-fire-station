@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;900&family=Inter:wght@300;400;500;600;700;900&family=JetBrains+Mono:wght@400;500;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-brand-cream: #F9F7F2;
+  --color-brand-dark: #1A1A1A;
+  --color-brand-red: #B91C1C;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #F9F7F2;
+  color: #1A1A1A;
+}
+
+/* Custom scrollbar matching bold black tone */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #F9F7F2;
+  border-left: 2px solid #1A1A1A;
+}
+::-webkit-scrollbar-thumb {
+  background: #1A1A1A;
+  border: 2px solid #F9F7F2;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B91C1C;
+}
